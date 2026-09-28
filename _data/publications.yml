@@ -2,8 +2,8 @@ main:
 
   - title: "Drifting Field Policy: A One-Step Generative Policy via Wasserstein Gradient Flow"
     authors: Juil Koo, <strong>Mingue Park</strong>, Jiwon Choi, Yunhong Min, Minhyuk Sung
-    conference_short: Preprint
-    conference: Preprint
+    conference_short: NeurIPS
+    conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
     pdf: https://arxiv.org/abs/2605.07727
     code: https://github.com/KAIST-Visual-AI-Group/DFP
     image: ./assets/img/dfp/thumbnail.png
