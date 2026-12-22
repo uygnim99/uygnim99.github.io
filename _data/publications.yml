@@ -1,5 +1,12 @@
 main:
 
+  - title: "Unbalanced W-Flow: Unbalanced Wasserstein Drifting under Finite-Batch Marginal Fluctuations"
+    authors: Jongwook Jeon, <strong>Mingue Park</strong>, Jiwon Choi, Jaihoon Kim, Yunhong Min, Minhyuk Sung
+    conference_short: Preprint
+    conference: Preprint
+    pdf: https://arxiv.org/abs/2610.18552
+    image: ./assets/img/uwflow/thumbnail.png
+
   - title: "Drifting Field Policy: A One-Step Generative Policy via Wasserstein Gradient Flow"
     authors: Juil Koo, <strong>Mingue Park</strong>, Jiwon Choi, Yunhong Min, Minhyuk Sung
     conference_short: NeurIPS
